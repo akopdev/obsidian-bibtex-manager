@@ -30,7 +30,7 @@ You can add BibTeX entries from Zotero, Mendeley, or any other popular reference
 2. In the side menu, select Community plugins.
 3. Select Browse and put "Obsidian BibTeX Manager" into search box.
 4. Select Install.
-5. Go to plugin settings and setup path to custom templates.
+5. Enable the plugin and follow the [literature note template example](docs/note-template.md).
 
 ## Development
 
